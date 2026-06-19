@@ -276,10 +276,20 @@ Pengaruh Media Sosial terhadap Minat Belajar Mahasiswa Universitas Islam Riau
 ---
 
 ## Screenshot
+## Screenshot Program
+
 ### Halaman Utama
-### Tanya Jawab AI
+<img src="SCREENSHOOT_PROGRAM/Halaman%20Utama.png" width="800">
+
+### Hasil Analisis
+<img src="SCREENSHOOT_PROGRAM/Hasil%20Analisis(1).png" width="800">
+
+<img src="SCREENSHOOT_PROGRAM/Hasil%20Analisis(2).png" width="800">
+
+<img src="SCREENSHOOT_PROGRAM/Hasil%20Analisis(3).png" width="800">
+
 ### Dashboard LangSmith
- Ada di dalam folder readme ini, pada gambar 1234 dan langsmith.png
+<img src="SCREENSHOOT_PROGRAM/langsmith.png" width="800">
 
 ---
 
