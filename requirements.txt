@@ -1,0 +1,10 @@
+langchain
+langgraph
+langsmith
+langchain-community
+langchain-ollama
+faiss-cpu
+pypdf
+sentence-transformers
+streamlit
+python-dotenv

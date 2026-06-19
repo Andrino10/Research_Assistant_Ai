@@ -1,0 +1,145 @@
+BAB 1. Konsep Dasar Penelitian
+Pengertian Penelitian
+
+Penelitian adalah proses ilmiah yang dilakukan secara sistematis untuk memperoleh pengetahuan baru, memecahkan masalah, atau menguji kebenaran suatu teori. Penelitian dilakukan berdasarkan metode ilmiah yang melibatkan identifikasi masalah, pengumpulan data, analisis data, dan penarikan kesimpulan.
+
+Tujuan Penelitian
+Menemukan fakta baru.
+Mengembangkan teori.
+Memecahkan masalah.
+Menguji hipotesis.
+Memberikan rekomendasi kebijakan.
+Karakteristik Penelitian
+Sistematis
+Objektif
+Logis
+Empiris
+Replikatif
+BAB 2. Penelitian Kuantitatif
+Definisi
+
+Penelitian kuantitatif merupakan metode penelitian yang menggunakan data numerik dan analisis statistik untuk menguji hubungan antar variabel.
+
+Karakteristik
+Menggunakan angka
+Menggunakan hipotesis
+Menggunakan sampel
+Menggunakan analisis statistik
+Kelebihan
+Objektif
+Mudah dianalisis
+Dapat digeneralisasi
+Kekurangan
+Kurang mendalam
+Tidak menggali makna sosial secara detail
+BAB 3. Penelitian Kualitatif
+Definisi
+
+Penelitian kualitatif merupakan penelitian yang bertujuan memahami fenomena sosial melalui observasi, wawancara, dan analisis dokumen.
+
+Karakteristik
+Data berupa kata-kata
+Bersifat eksploratif
+Fleksibel
+Teknik Pengumpulan Data
+Wawancara
+Observasi
+Dokumentasi
+BAB 4. Populasi dan Sampel
+Populasi
+
+Populasi adalah seluruh objek penelitian yang memiliki karakteristik tertentu.
+
+Sampel
+
+Sampel adalah sebagian anggota populasi yang dipilih sebagai sumber data.
+
+Teknik Sampling
+Probability Sampling
+Simple Random Sampling
+Stratified Sampling
+Cluster Sampling
+Non Probability Sampling
+Purposive Sampling
+Quota Sampling
+Snowball Sampling
+BAB 5. Hipotesis
+Pengertian Hipotesis
+
+Hipotesis adalah jawaban sementara terhadap rumusan masalah penelitian.
+
+Jenis Hipotesis
+Hipotesis Nol
+H
+0
+	​
+
+
+Tidak terdapat pengaruh.
+
+Hipotesis Alternatif
+H
+1
+	​
+
+
+Terdapat pengaruh.
+
+Contoh
+
+H₀: Media sosial tidak berpengaruh terhadap minat beli.
+
+H₁: Media sosial berpengaruh terhadap minat beli.
+
+BAB 6. Variabel Penelitian
+Variabel Independen
+
+Variabel yang memengaruhi.
+
+Variabel Dependen
+
+Variabel yang dipengaruhi.
+
+Variabel Moderasi
+
+Variabel yang memperkuat atau memperlemah hubungan.
+
+Variabel Intervening
+
+Variabel perantara.
+
+BAB 7. Instrumen Penelitian
+Kuesioner
+
+Daftar pertanyaan tertulis kepada responden.
+
+Wawancara
+
+Pengumpulan data melalui tanya jawab langsung.
+
+Observasi
+
+Pengamatan langsung terhadap objek penelitian.
+
+BAB 8. Skala Pengukuran
+Skala Nominal
+
+Contoh:
+
+Jenis kelamin
+Agama
+Skala Ordinal
+
+Contoh:
+
+Ranking
+Skala Interval
+
+Contoh:
+
+Suhu
+Skala Rasio
+
+Contoh:
+
+Pendapatan

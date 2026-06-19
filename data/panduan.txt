@@ -1,0 +1,74 @@
+BAB I Pendahuluan
+Latar Belakang
+
+Menjelaskan alasan penelitian dilakukan.
+
+Rumusan Masalah
+
+Pertanyaan penelitian yang akan dijawab.
+
+Tujuan Penelitian
+
+Hasil yang ingin dicapai.
+
+Manfaat Penelitian
+Teoritis
+Praktis
+BAB II Kajian Pustaka
+Teori Utama
+
+Landasan konseptual penelitian.
+
+Penelitian Terdahulu
+
+Ringkasan penelitian sebelumnya.
+
+Kerangka Berpikir
+
+Alur logis hubungan antar variabel.
+
+Hipotesis
+
+Dugaan sementara.
+
+BAB III Metode Penelitian
+Jenis Penelitian
+Kuantitatif
+Kualitatif
+Lokasi Penelitian
+
+Tempat penelitian dilakukan.
+
+Populasi dan Sampel
+
+Penentuan responden.
+
+Teknik Pengumpulan Data
+Kuesioner
+Wawancara
+Observasi
+Teknik Analisis Data
+Statistik Deskriptif
+Regresi Linear
+Korelasi
+BAB IV Hasil dan Pembahasan
+Deskripsi Data
+
+Karakteristik responden.
+
+Hasil Analisis
+
+Pengolahan data.
+
+Pembahasan
+
+Interpretasi hasil penelitian.
+
+BAB V Penutup
+Kesimpulan
+
+Ringkasan hasil penelitian.
+
+Saran
+
+Rekomendasi untuk penelitian berikutnya.

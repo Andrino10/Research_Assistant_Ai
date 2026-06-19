@@ -1,0 +1,147 @@
+BAB 1. Statistik Deskriptif
+Mean
+
+Rumus:
+
+x
+ˉ
+=
+n
+∑x
+	​
+
+Median
+
+Nilai tengah dari data.
+
+Modus
+
+Nilai yang paling sering muncul.
+
+BAB 2. Uji Validitas
+Pengertian
+
+Validitas menunjukkan kemampuan instrumen dalam mengukur apa yang seharusnya diukur.
+
+Kriteria
+
+Jika:
+
+r
+hitung
+	​
+
+>r
+tabel
+	​
+
+
+maka instrumen valid.
+
+BAB 3. Uji Reliabilitas
+Pengertian
+
+Reliabilitas menunjukkan konsistensi instrumen penelitian.
+
+Cronbach Alpha
+
+Rumus:
+
+α=
+k−1
+k
+	​
+
+(1−
+σ
+t
+2
+	​
+
+∑σ
+i
+2
+	​
+
+	​
+
+)
+Interpretasi
+Alpha	Kategori
+> 0,90	Sangat Baik
+0,80–0,90	Baik
+0,70–0,80	Diterima
+BAB 4. Uji Normalitas
+Tujuan
+
+Mengetahui apakah data berdistribusi normal.
+
+Metode
+Kolmogorov-Smirnov
+Shapiro-Wilk
+BAB 5. Uji Multikolinearitas
+Kriteria
+Tolerance > 0,10
+VIF < 10
+BAB 6. Uji Heteroskedastisitas
+Tujuan
+
+Mengetahui kesamaan varians residual.
+
+Metode
+Glejser
+Scatterplot
+BAB 7. Analisis Korelasi
+Rumus Pearson
+r=
+[n∑x
+2
+−(∑x)
+2
+][n∑y
+2
+−(∑y)
+2
+]
+	​
+
+n∑xy−(∑x)(∑y)
+	​
+
+Interpretasi
+Nilai r	Hubungan
+0,00–0,19	Sangat Lemah
+0,20–0,39	Lemah
+0,40–0,59	Sedang
+0,60–0,79	Kuat
+0,80–1,00	Sangat Kuat
+BAB 8. Regresi Linear
+Persamaan
+Y=a+bX
+Interpretasi
+a = konstanta
+b = koefisien regresi
+BAB 9. Uji t
+Tujuan
+
+Mengetahui pengaruh parsial variabel independen.
+
+Keputusan
+
+Jika:
+
+t
+hitung
+	​
+
+>t
+tabel
+	​
+
+
+maka H₀ ditolak.
+
+BAB 10. Uji F
+Tujuan
+
+Mengetahui pengaruh simultan variabel independen.
